@@ -5,7 +5,7 @@ import eslintJs from "@eslint/js";
 import tseslint from "typescript-eslint";
 
 export default defineConfig([
-  globalIgnores(["dist/", ".astro/", ".wrangler/"]),
+  globalIgnores(["dist/", ".astro/", ".wrangler/", ".cloudflare/"]),
   eslintJs.configs.recommended,
   tseslint.configs.recommended,
   ...eslintAstro.configs.recommended,

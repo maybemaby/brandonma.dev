@@ -1,4 +1,13 @@
-onlyBuiltDependencies:
-  - esbuild
-  - workerd
-  - sharp
+allowBuilds:
+  esbuild: true
+  workerd: true
+  sharp: true
+
+# Newly upgraded packages published within pnpm 12's default 24h release-age window
+minimumReleaseAgeExclude:
+  - "@fontsource/geist-sans@6.0.2"
+  - "iron-webcrypto@1.2.4"
+  - "svelte@5.64.0"
+  - "unified@11.0.6"
+  - "unist-util-is@6.0.2"
+  - "vfile@6.0.4"
